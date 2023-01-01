@@ -7,3 +7,11 @@ Welcome to the vasishth.github.io wiki!
     git add .gitignore
     git commit -m '.DS_Store banished!'
     git push
+
+# Julia usage
+
+Create symlink: https://julialang.org/downloads/platform/
+
+sudo mkdir -p /usr/local/bin
+sudo rm -f /usr/local/bin/julia
+sudo ln -s /Applications/Julia-1.8.app/Contents/Resources/julia/bin/julia /usr/local/bin/julia
